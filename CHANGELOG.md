@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.2
+
+- Rebuilt with latest SDK (FW 14.42 support)
+
+---
+
 ## v1.5.1
 
 - Added support for PS5 backport patches that previously appeared as unknown packages
